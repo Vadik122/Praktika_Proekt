@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справка - Промышленные предприятия Беларуси</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 40px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-left: 5px solid #2a5298;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        h3 {
+            color: #2a5298;
+            margin: 20px 0 10px;
+            font-size: 1.4rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .screenshot {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .screenshot img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e1e5eb;
+            max-height: 500px;
+            object-fit: contain;
+        }
+
+        .caption {
+            font-style: italic;
+            color: #666;
+            margin-top: 10px;
+            font-size: 0.95rem;
+        }
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature {
+            background: #f0f5ff;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .feature h4 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            background: #f9fafc;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .step-number {
+            background: #2a5298;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #666;
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid #e1e5eb;
+        }
+
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+
+        .installer-info {
+            background: #e8f4ff;
+            border-left: 4px solid #2a5298;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #2a5298;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #1e3c72;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            section {
+                padding: 20px;
+            }
+            
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .screenshot img {
+                max-height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Промышленные предприятия Беларуси</h1>
+            <p class="subtitle">Интерактивное приложение для изучения промышленных гигантов Беларуси. Здесь вы найдёте всю необходимую информацию о том, как скачать, установить и использовать приложение.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>О приложении</h2>
+            <p>«Промышленные предприятия Беларуси» — это интерактивное образовательное приложение, которое позволяет совершить увлекательное путешествие по промышленным гигантам Беларуси. Приложение предназначено для студентов, преподавателей, работников заводов и всех, кто интересуется промышленностью и экономикой страны.</p>
+            
+            <div class="feature-list">
+                <div class="feature">
+                    <h4>Интерактивная карта</h4>
+                    <p>Исследуйте расположение заводов по всей Беларуси. Удобная карта позволяет быстро находить интересующие предприятия.</p>
+                </div>
+                <div class="feature">
+                    <h4>Карточка завода</h4>
+                    <p>Подробная информация о каждом предприятии: история, продукция, контакты и фотографии.</p>
+                </div>
+                <div class="feature">
+                    <h4>Викторина</h4>
+                    <p>Проверьте свои знания о заводах Беларуси в увлекательном формате викторины с вопросами разной сложности.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="download">
+            <h2>Как скачать и установить приложение</h2>
+            <p>Приложение поставляется в виде установщика для Windows. Просто скачайте установщик и запустите его.</p>
+            
+            <div class="installer-info">
+                <h3>Скачайте установщик</h3>
+                <p>Нажмите кнопку ниже, чтобы скачать установщик приложения:</p>
+                <a href="#" class="download-btn">Скачать установщик (Windows)</a>
+                <p style="margin-top: 15px; font-size: 0.9rem;">Размер файла: ~150 МБ | Версия: 1.0</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">1</div>
+                <div>
+                    <h3>Скачайте установщик</h3>
+                    <p>Нажмите на ссылку выше, чтобы скачать файл установщика <span class="highlight">"Промышленные_предприятия_Беларуси_Setup.exe"</span> на ваш компьютер.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ СКАЧИВАНИЯ УСТАНОВЩИКА -->
+                <img src="1.png" alt="Скачивание установщика">
+                <p class="caption">Рис. 1: Скачивание установщика приложения</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <div>
+                    <h3>Запустите установщик</h3>
+                    <p>Найдите скачанный файл в папке "Загрузки" и дважды щелкните по нему, чтобы запустить процесс установки.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ ЗАПУСКА УСТАНОВЩИКА -->
+                <img src="2.png" alt="Запуск установщика">
+                <p class="caption">Рис. 2: Окно установщика приложения</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <div>
+                    <h3>Следуйте инструкциям установщика</h3>
+                    <p>Следуйте шагам мастера установки. Вы можете выбрать папку для установки приложения или оставить предложенный вариант.</p>
+                </div>
+            </div>
+            
+            <div class="warning">
+                <strong>Внимание:</strong> При первом запуске приложения система безопасности Windows может предупредить о запуске неизвестного приложения. Нажмите "Дополнительные сведения" и затем "Выполнить в любом случае", так как это безопасное приложение.
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <div>
+                    <h3>Запустите приложение</h3>
+                    <p>После завершения установки приложение автоматически создаст ярлык на рабочем столе. Нажмите на него, чтобы запустить приложение.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ ЯРЛЫКА НА РАБОЧЕМ СТОЛЕ -->
+                <img src="3.png" alt="Ярлык приложения на рабочем столе">
+                <p class="caption">Рис. 3: Ярлык приложения на рабочем столе</p>
+            </div>
+        </section>
+
+        <section id="how-to-use">
+            <h2>Как пользоваться приложением</h2>
+            <p>Приложение имеет интуитивно понятный интерфейс. Основные разделы доступны из главного меню.</p>
+            
+            <div class="step">
+                <div class="step-number">1</div>
+                <div>
+                    <h3>Главный экран</h3>
+                    <p>После запуска приложения вы увидите главный экран с несколькими разделами: <span class="highlight">Карта</span>, <span class="highlight">Список заводов</span>, <span class="highlight">Викторина</span>, <span class="highlight">О приложении</span> и <span class="highlight">Связь с разработчиком</span>.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ ГЛАВНОГО ЭКРАНА ПРИЛОЖЕНИЯ -->
+                <img src="4.png" alt="Главный экран приложения">
+                <p class="caption">Рис. 4: Главный экран приложения с основными разделами</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <div>
+                    <h3>Работа с картой</h3>
+                    <p>В разделе <span class="highlight">"Карта"</span> вы можете увидеть интерактивную карту Беларуси с отметками промышленных предприятий. Нажмите на любую отметку, чтобы увидеть краткую информацию о заводе и перейти к его карточке.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ КАРТЫ -->
+                <img src="5.png" alt="Интерактивная карта приложения">
+                <p class="caption">Рис. 5: Интерактивная карта с отметками предприятий</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <div>
+                    <h3>Просмотр карточки завода</h3>
+                    <p>В карточке завода вы найдёте подробную информацию: историю, описание продукции, фотографии, контактные данные. Для навигации между заводами используйте кнопки "Назад" и "Вперёд" или список предприятий.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ КАРТОЧКИ ЗАВОДА -->
+                <img src="6.png" alt="Карточка завода">
+                <p class="caption">Рис. 6: Пример карточки завода с подробной информацией</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <div>
+                    <h3>Прохождение викторины</h3>
+                    <p>В разделе <span class="highlight">"Викторина"</span> вы можете проверить свои знания о промышленных предприятиях Беларуси. Выбирайте правильные ответы из предложенных вариантов. После завершения викторины вы увидите количество правильных ответов.</p>
+                </div>
+            </div>
+            
+            <div class="screenshot">
+                <!-- ВСТАВЬТЕ СКРИНШОТ ВИКТОРИНЫ -->
+                <img src="7.png" alt="Экран викторины">
+                <p class="caption">Рис. 7: Пример вопроса в викторине</p>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Полезные советы</h2>
+            <ul>
+                <li>Используйте <strong>поиск</strong> в разделе "Список заводов" для быстрого нахождения нужного предприятия.</li>
+                <li>В карточке завода можно <strong>сохранить информацию</strong> в избранное для быстрого доступа позже.</li>
+                <li>В викторине есть подсказки — нажмите на иконку "?", если затрудняетесь с ответом.</li>
+                <li>Регулярно проверяйте наличие обновлений приложения на нашем сайте.</li>
+                <li>Если у вас возникли вопросы или предложения, используйте раздел <strong>"Связь с разработчиком"</strong> в главном меню.</li>
+            </ul>
+        </section>
+
+        <section id="system-requirements">
+            <h2>Системные требования</h2>
+            <ul>
+                <li><strong>Операционная система:</strong> Windows 10 или новее (64-бит)</li>
+                <li><strong>Процессор:</strong> Intel Core i3 или эквивалент AMD</li>
+                <li><strong>Оперативная память:</strong> 4 ГБ RAM</li>
+                <li><strong>Видеокарта:</strong> с поддержкой DirectX 11</li>
+                <li><strong>Место на диске:</strong> 500 МБ свободного места</li>
+                <li><strong>Разрешение экрана:</strong> 1280x720 или выше</li>
+            </ul>
+        </section>
+
+        <section id="support">
+            <h2>Техническая поддержка</h2>
+            <p>Если у вас возникли проблемы с установкой или использованием приложения, обратитесь в техническую поддержку:</p>
+            <ul>
+                <li>Через раздел <strong>"Связь с разработчиком"</strong> в приложении</li>
+                <li>По электронной почте: <strong>support@belarus-industry.app</strong></li>
+                <li>На нашем сайте в разделе "Поддержка"</li>
+            </ul>
+            <p>Пожалуйста, при обращении укажите версию Windows, характеристики вашего компьютера и подробное описание проблемы.</p>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Приложение "Промышленные предприятия Беларуси". Все права защищены.</p>
+            <p>Версия приложения: 1.0 | Последнее обновление: декабрь 2025</p>
+        </div>
+    </footer>
+</body>
+</html>

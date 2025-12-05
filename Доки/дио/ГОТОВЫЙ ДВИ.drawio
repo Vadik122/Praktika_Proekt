@@ -1,0 +1,217 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
+  <diagram name="Страница-1" id="tdheh7LD1Z8LlqWUeFEd">
+    <mxGraphModel dx="2905" dy="732" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <object label="" id="0">
+          <mxCell />
+        </object>
+        <mxCell id="1" parent="0" />
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="60" width="30" x="-788" y="559" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-728" y="589" as="sourcePoint" />
+            <mxPoint x="-618" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yUCKHjvsIw21I5zNg7Iv-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-728" y="589" as="sourcePoint" />
+            <mxPoint x="-638" y="709" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="Посмотреть водную информацию" vertex="1">
+          <mxGeometry height="80" width="120" x="-618" y="409" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="Связь с разработчиком" vertex="1">
+          <mxGeometry height="80" width="120" x="-608" y="639" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Просмотреть карту регионов &lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-598" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Посмотреть карту выбраного региона&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-147.99999999999994" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Выбрать город в регионе&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-377.99999999999994" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="yUCKHjvsIw21I5zNg7Iv-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;ПОсмотреть список предприятий города&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-147.99999999999994" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-1" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yUCKHjvsIw21I5zNg7Iv-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-728" y="589" as="sourcePoint" />
+            <mxPoint x="-578" y="639" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-4" edge="1" parent="1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yUCKHjvsIw21I5zNg7Iv-19" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-478" y="568.76" as="sourcePoint" />
+            <mxPoint x="-378" y="569" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-6" connectable="0" parent="zbm0Yt9ELicFwkwvYj4W-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;include&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-7" edge="1" parent="1" source="yUCKHjvsIw21I5zNg7Iv-21" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="yUCKHjvsIw21I5zNg7Iv-19" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-338" y="649" as="sourcePoint" />
+            <mxPoint x="-238" y="649.24" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-8" connectable="0" parent="zbm0Yt9ELicFwkwvYj4W-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-9" edge="1" parent="1" source="yUCKHjvsIw21I5zNg7Iv-17" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;entryX=0.961;entryY=0.277;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="yUCKHjvsIw21I5zNg7Iv-19" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-89" y="537" as="sourcePoint" />
+            <mxPoint x="-188" y="509" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zbm0Yt9ELicFwkwvYj4W-10" connectable="0" parent="zbm0Yt9ELicFwkwvYj4W-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Анализировать поисковые запросы&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-378" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-5" edge="1" parent="1" source="yUCKHjvsIw21I5zNg7Iv-12" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="QVAOE9LVzBubnN8megXw-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-448" y="609" as="sourcePoint" />
+            <mxPoint x="-348" y="609.24" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-6" connectable="0" parent="QVAOE9LVzBubnN8megXw-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;include&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Поиск завода по регионам&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-167.99999999999994" y="639" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-14" edge="1" parent="1" source="QVAOE9LVzBubnN8megXw-13" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="QVAOE9LVzBubnN8megXw-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-656.5" y="858" as="sourcePoint" />
+            <mxPoint x="-528" y="739" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-15" connectable="0" parent="QVAOE9LVzBubnN8megXw-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Викторина&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-378" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-17" edge="1" parent="1" source="yUCKHjvsIw21I5zNg7Iv-12" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="QVAOE9LVzBubnN8megXw-16" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-477.0035931288071" y="472.2842712474618" as="sourcePoint" />
+            <mxPoint x="-398.43" y="534" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-18" connectable="0" parent="QVAOE9LVzBubnN8megXw-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;include&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Загрузка предприятия рандомом&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-148" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-20" edge="1" parent="1" source="QVAOE9LVzBubnN8megXw-19" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=-0.006;exitY=0.577;exitDx=0;exitDy=0;exitPerimeter=0;" target="QVAOE9LVzBubnN8megXw-16" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="32" y="349" as="sourcePoint" />
+            <mxPoint x="-248" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-21" connectable="0" parent="QVAOE9LVzBubnN8megXw-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Результат викторины&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-148" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-24" edge="1" parent="1" source="QVAOE9LVzBubnN8megXw-23" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;" target="QVAOE9LVzBubnN8megXw-16" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-138" y="229" as="sourcePoint" />
+            <mxPoint x="-432" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-25" connectable="0" parent="QVAOE9LVzBubnN8megXw-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Выбор количества вопросов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-148" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-27" edge="1" parent="1" source="QVAOE9LVzBubnN8megXw-26" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;entryX=0.774;entryY=0.024;entryDx=0;entryDy=0;entryPerimeter=0;" target="QVAOE9LVzBubnN8megXw-16" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-314" y="239" as="sourcePoint" />
+            <mxPoint x="-608" y="244" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QVAOE9LVzBubnN8megXw-28" connectable="0" parent="QVAOE9LVzBubnN8megXw-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-1" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-728" y="589" as="sourcePoint" />
+            <mxPoint x="-683" y="409" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Справка&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-718" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Загрузка HTML документа&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-528" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-4" edge="1" parent="1" source="XDVUFLGtsNzfd8WVBdBk-3" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XDVUFLGtsNzfd8WVBdBk-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-638" y="219" as="sourcePoint" />
+            <mxPoint x="-661" y="311" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-5" connectable="0" parent="XDVUFLGtsNzfd8WVBdBk-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Отправка сообщения на почту&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-398" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-7" edge="1" parent="1" source="XDVUFLGtsNzfd8WVBdBk-6" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.994;entryY=0.626;entryDx=0;entryDy=0;entryPerimeter=0;" target="yUCKHjvsIw21I5zNg7Iv-10" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-498" y="619" as="sourcePoint" />
+            <mxPoint x="-458" y="769" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XDVUFLGtsNzfd8WVBdBk-8" connectable="0" parent="XDVUFLGtsNzfd8WVBdBk-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 12px; text-align: left; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&amp;lt;extend&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0413" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SLuzr9THkOzDciGoRKPG-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="60" width="30" x="-1210" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="SLuzr9THkOzDciGoRKPG-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;div style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Просмотреть карту регионов &lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-1020" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="SLuzr9THkOzDciGoRKPG-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SLuzr9THkOzDciGoRKPG-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1150" y="380" as="sourcePoint" />
+            <mxPoint x="-1000" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
